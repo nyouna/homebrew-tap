@@ -33,8 +33,13 @@ cask "opentabletdriver" do
     Open it once, then allow it in:
       System Settings > Privacy & Security > Open Anyway
 
-    It also needs these permissions in System Settings > Privacy & Security:
-      Accessibility
+    It also needs two permissions in System Settings > Privacy & Security:
       Input Monitoring
+      System & App Protection Override (macOS 27.3 and later)
+        Called "Device Control and Data Access" on macOS 27.0 to 27.2,
+        and "Accessibility" on macOS 26 and earlier.
+
+    The second one gives the app full control of your Mac and access to your
+    data, so only allow it if you trust OpenTabletDriver.
   EOS
 end
